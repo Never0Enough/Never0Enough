@@ -2,4 +2,4 @@
 - ☁️ Cloud & DevOps Enthusiast
 - 🐳 I work with Docker, Azure Container Apps, and GitHub Actions
 - 🐍 I'm interested in automation, Python scripting, and cloud infrastructure
-- 🔗 [LinkedIn](https://www.linkedin.com/in/[YOUR_LINKEDIN_HERE](https://www.linkedin.com/in/daniels-nesko-a7a654417/)
+- 🔗 [LinkedIn][(https://www.linkedin.com/in/[YOUR_LINKEDIN_HERE](https://www.linkedin.com/in/daniels-nesko-a7a654417/)](https://www.linkedin.com/in/daniels-nesko-a7a654417/)
